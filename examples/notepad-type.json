@@ -1,0 +1,7 @@
+[
+  { "op": "activate", "title": "notepad" },
+  { "op": "wait", "ms": 300 },
+  { "op": "paste", "text": "hello from hands" },
+  { "op": "key", "key": "{ENTER}" },
+  { "op": "key", "key": "^s" }
+]

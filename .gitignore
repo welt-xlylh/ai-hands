@@ -1,0 +1,4 @@
+tests/_v.png
+tests/*.log
+*.tmp
+*.bak
